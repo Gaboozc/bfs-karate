@@ -7,7 +7,7 @@ export const content = {
     tagline:  "Better. Stronger. Faster.",
     sub:      "Martial Arts & High Performance",
     description: "Academia de artes marciales y alto rendimiento. Formamos atletas completos: disciplina mental, tecnica depurada y condicionamiento fisico de elite. Para ninos, jovenes y adultos.",
-    founded:  "{{2010}}",
+    founded:  "2022",
     phone:    "+52 56 3406 4647",
     whatsapp: "525563406647",
     email:    "{{info@bfsmartialart.com}}",
@@ -35,11 +35,12 @@ export const content = {
       "Entrenadores certificados CONADE",
       "Primeros auxilios y RCP",
     ],
+    // Cifras tomadas del CV del Sensei. No se publica nada que no este ahi.
     stats: [
-      { value: "{{+500}}", label: "Atletas formados" },
-      { value: "{{15+}}",  label: "Anos de trayectoria" },
-      { value: "{{120+}}", label: "Medallas ganadas" },
-      { value: "{{8}}",    label: "Instructores certificados" },
+      { value: "+150", label: "Alumnos activos" },
+      { value: "18",   label: "Anos ensenando" },
+      { value: "2",    label: "Academias" },
+      { value: "5",    label: "Paises donde ha competido" },
     ],
   },
 
@@ -54,7 +55,7 @@ export const content = {
   ],
 
   hero: {
-    eyebrow:    "San Francisco Coacalco · Est. {{2010}}",
+    eyebrow:    "San Francisco Coacalco · Est. 2022",
     headline:   "BETTER.\nSTRONGER.\nFASTER.",
     subheadline:"Formamos atletas completos. No solo luchadores — personas con disciplina, enfoque y caracter. Clases para todas las edades y niveles.",
     cta:        { primary:"Inscribete Ahora", secondary:"Ver Programas", sponsor:"Vuelvete Sponsor" },
@@ -172,17 +173,21 @@ export const content = {
     {
       id: 1,
       name:    "Rafael Zain Pedraza Munguia",
-      rank:    "Cinta Negra 4° Dan",
+      rank:    "Cinta Negra 3er Dan",
       title:   "Fundador & Director Tecnico",
-      bio:     "Fundador de BFS Martial Arts y cabeza tecnica de la academia. Cinturon Negro 4° Dan con trayectoria en competencia nacional e internacional. Atleta Top Ten Mexico en kickboxing y pointfighting bajo la organizacion NASKA, con participacion en torneos de alto nivel a lo largo de su carrera. Su metodologia combina la disciplina tradicional del karate con el dinamismo del alto rendimiento moderno, formando atletas completos — no solo en tecnica, sino en caracter y enfoque mental.",
+      bio:     "Campeon mundial de la liga NASKA en Estados Unidos y campeon nacional WAKO. Ha ganado en Mexico, Estados Unidos, Canada, Venezuela y Guatemala, y es el primer atleta mexicano patrocinado por TopTen, la marca mas grande del sport karate a nivel mundial. Cinta negra en tres disciplinas —karate-do, taekwondo y kenpo americano— con 18 anos ensenando, entre ellos cuatro en Atlanta, Georgia. En 2022 fundo BFS Martial Arts & High Performance, que hoy tiene dos academias y mas de 150 alumnos. Su metodologia combina la disciplina del karate tradicional con el acondicionamiento del alto rendimiento moderno.",
       quote:   "El karate no es solo una tecnica de combate. Es una forma de vida.",
       photo:   "/instructor-zain.jpg",
-      specialties: ["Karate", "Kickboxing", "Pointfighting", "Alto Rendimiento"],
+      specialties: ["Karate Deportivo", "Point Fighting", "Kickboxing", "Taekwondo", "Kenpo Americano", "Alto Rendimiento"],
       achievements: [
-        "Atleta Top Ten Mexico — Kickboxing & Pointfighting",
-        "Competidor NASKA (North American Sport Karate Association)",
-        "Cinturon Negro 4° Dan",
-        "Fundador de BFS Martial Arts",
+        "Campeon mundial NASKA (North American Sport Karate Association)",
+        "Campeon nacional WAKO, avalado por CONADE y FENAKIB",
+        "Primer atleta mexicano patrocinado por TopTen",
+        "Primer mexicano en ganar el premio VFT (Ultimo Guerrero en Pie)",
+        "Seleccion nacional WAKO 2024 — 2do lugar Panamericano",
+        "Mejor Trayectoria Deportiva, municipio de Coacalco 2023",
+        "Cinta negra en karate-do, taekwondo y kenpo americano",
+        "Fundador de BFS Martial Arts & High Performance",
       ],
       instagram: "@zainpedraza",
       beltColor: "#0a0a0a",
@@ -191,24 +196,41 @@ export const content = {
 
   // Contenido exclusivo de la pagina Instructor
   instructorPage: {
-    // Linea de tiempo — los anos son estimados, confirmar con el Sensei
+    // Trayectoria tomada del CV del Sensei. Todas las fechas y resultados
+    // salen de ahi: no hay nada estimado.
     trayectoria: [
-      { year:"{{2003}}", title:"Inicio en el karate",              desc:"Comienza su formacion en karate tradicional, enfocado en kata y fundamentos." },
-      { year:"{{2009}}", title:"Primer cinturon negro — 1er Dan",  desc:"Obtiene el grado de cinta negra y empieza a asistir en la instruccion de grupos infantiles." },
-      { year:"{{2012}}", title:"Entrada a competencia NASKA",      desc:"Debuta en el circuito de la North American Sport Karate Association en pointfighting." },
-      { year:"{{2015}}", title:"Top Ten Mexico",                   desc:"Alcanza el ranking Top Ten nacional en kickboxing y pointfighting." },
-      { year:"{{2018}}", title:"Fundacion de BFS Martial Arts",    desc:"Abre la academia en San Francisco Coacalco con una metodologia propia: tecnica, fuerza y velocidad en ese orden." },
-      { year:"{{2023}}", title:"Cuarto Dan",                       desc:"Recibe el grado de 4° Dan y consolida el programa de alto rendimiento de la academia." },
+      { year:"2012", title:"Primeros titulos nacionales",
+        desc:"Arranca su etapa competitiva ganando Gold Fighter y Guerreros, y entra como instructor en Matsumura Martial Arts and Fitness." },
+      { year:"2013", title:"Salto al circuito internacional",
+        desc:"Gana los Panamerican Internationals y empieza a competir fuera de Mexico." },
+      { year:"2018", title:"Battle of Atlanta y mudanza a Estados Unidos",
+        desc:"Gana uno de los torneos mas prestigiados del sport karate mundial y se integra como instructor y gerente en Dojo, empresa con cinco franquicias en Atlanta, Georgia." },
+      { year:"2019", title:"Ano internacional",
+        desc:"Gana el US Open, Quebec Open, Blue Grass, Dixieland Nationals, AKA Warrior Cup, el Panamericano WKC en Guatemala y la Batalla de Venezuela." },
+      { year:"2022", title:"Funda BFS Martial Arts & High Performance",
+        desc:"Regresa a Mexico y abre la academia en San Francisco Coacalco con metodologia propia: tecnica, fuerza y velocidad en ese orden." },
+      { year:"2023", title:"Reconocimiento del municipio",
+        desc:"Recibe el premio a Mejor Trayectoria Deportiva de Coacalco y carga la antorcha del municipio. Ese ano tambien gana el Gran Jaguar en Guatemala." },
+      { year:"2024", title:"Seleccion nacional WAKO",
+        desc:"Forma parte de la seleccion mexicana WAKO y obtiene el segundo lugar en el Panamericano." },
     ],
     filosofia: {
       title: "Como entrena el Sensei",
       items: [
+        { title:"Lo aprendio compitiendo", desc:"No ensena teoria de libro: ha ganado a los mejores peleadores del mundo en las ligas mas grandes —NASKA y WAKO— y lo que corrige en clase es lo que le funciono en el tatami." },
         { title:"Correccion individual, siempre", desc:"Ningun alumno termina una clase sin al menos una correccion dirigida a el por su nombre. El grupo avanza, pero nadie se queda atras." },
-        { title:"Exigencia sin humillacion",      desc:"El nivel de exigencia es alto y no se negocia. El trato, en cambio, nunca se usa como herramienta de presion." },
-        { title:"El caracter antes que el trofeo", desc:"Los resultados en competencia llegan solos cuando la disciplina esta bien construida. El proceso no se salta." },
-        { title:"Adaptacion por etapa",            desc:"Un nino de 6 anos, un competidor de 16 y un adulto de 45 no entrenan igual. La carga se ajusta a cada cuerpo." },
+        { title:"Exigencia sin humillacion", desc:"El nivel de exigencia es alto y no se negocia. El trato, en cambio, nunca se usa como herramienta de presion." },
+        { title:"Adaptacion por etapa", desc:"Un nino de 6 anos, un competidor de 16 y un adulto de 45 no entrenan igual. La carga se ajusta a cada cuerpo." },
       ],
     },
+    // Cobertura en medios, verificable en los enlaces
+    prensa: [
+      { medio:"Black Belt Magazine", url:"https://blackbeltmag.com/zain-pedraza" },
+      { medio:"TDE Power",           url:"https://www.tdepower.com/zain-pedraza" },
+      { medio:"Revista O Sensei",    url:"https://revistaosensei.blogspot.com/2019/07/el-gran-combate-de-la-noche-venezuela.html" },
+    ],
+    // Marcas que lo respaldan como atleta
+    patrocinadores: ["TopTen", "Century", "Combat Shop", "Team Dojo Elite"],
   },
 
   // Horario semanal — filas = clases, columnas = dias
